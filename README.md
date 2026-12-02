@@ -1,5 +1,7 @@
 # Project 8 - Laravel 12 dan Fortify
-
+Riski Amanda                                                
+NIM : 0702243150                                                                
+Dosen : Suhendri, M.Kom MataKuliah : Programan Berbasis Web Lanjutan                                        
 Project ini adalah pengembangan Sistem Akademik dari MVC sederhana menjadi
 aplikasi menggunakan Framework Laravel 12.
 
